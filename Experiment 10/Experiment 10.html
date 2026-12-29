@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ShopEase Navbar</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #222;
+            color: white;
+            padding: 15px 20px;
+        }
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .links {
+            display: flex;
+            gap: 25px;
+        }
+        .links a, .actions a {
+            color: white;
+            text-decoration: none;
+        }
+        .actions {
+            display: flex;
+            gap: 20px;
+        }
+        #menu-toggle {
+            display: none;
+        }
+        .hamburger {
+            display: none;
+            font-size: 28px;
+            cursor: pointer;
+        }
+        .welcome {
+            padding: 5px;
+        }
+        @media (max-width: 768px) {
+            .navbar {
+                flex-wrap: wrap;
+            }
+            .hamburger {
+                display: block;
+            }
+            .links {
+                display: none;
+                flex-direction: column;
+                width: 100%;
+                text-align: center;
+                padding: 15px 0;
+            }
+            #menu-toggle:checked ~ .links {
+                display: flex;
+            }
+            .actions {
+                margin-left: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+<nav class="navbar">
+        <div class="logo">ShopEase</div>
+
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="hamburger">☰</label>
+
+        <div class="links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Categories</a>
+            <a href="#">Deals</a>
+            <a href="#">Contact</a>
+        </div>
+
+        <div class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+    </nav>
+
+    <CENTER><div class="welcome">
+        <h3>Welcome to ShopEase!</h3>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </div></CENTER>
+
+    <footer style="text-align: center; margin-top: 50px;font-size: 12px;">
+        <div style="border: 1px solid #302828; padding: 15px; margin-top: 300px; font-family: Arial, sans-serif; line-height: 1.6;">
+            <b>Subject:</b> Web Designing Lab (25VA151)<br>
+            <b>Experiment No.: 10</b><br>
+            <b>Name:</b>Riddhima Maurya<br>
+            <b>Branch/Section:</b> CSE AIML 4<br>
+            <b>Admission Number / Roll Number:</b> 2026B15310104
+        </div>
+    </footer>
+
+</body>
+</html>
